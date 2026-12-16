@@ -2,7 +2,7 @@
 
 **An interactive editorial study showing how the exact same offer, at the exact same price, can be perceived as worth more—or less—depending purely on visual pacing, negative space, typography, tone of voice, and price framing.**
 
-> **[→ Open the Live Demo](https://tatiana-passarella.github.io/valore-del-contesto/)**
+> **[→ Open the Live Demo]([https://tatiana-passarella.github.io/valore-del-contesto/](https://tatiana-passarella.github.io/the-value-of-context/))**
 > Opens in **Italian** by default, with an instant **IT / EN** switch in the top right (or open it directly in English with [`?lang=en`](https://tatiana-passarella.github.io/valore-del-contesto/?lang=en)).
 
 ---
